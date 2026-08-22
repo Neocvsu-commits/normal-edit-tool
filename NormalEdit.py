@@ -1,9 +1,9 @@
 bl_info = {
-    "name": "Normal Tools v3.0",
+    "name": "NormalEdit",
     "author": "Neo",
-    "version": (3, 0, 0),
+    "version": (2, 0, 0),
     "blender": (4, 2, 0),
-    "location": "View3D > Sidebar > Normal Tools",
+    "location": "View3D > Sidebar > NormalEdit",
     "description": "法线工具集：智能压面、手动压面、解锁重置、硬边面选择、锁定法线、SG转法线",
     "category": "Mesh",
 }
@@ -400,11 +400,11 @@ class NORMALTOOLS_OT_SGToNormals(bpy.types.Operator):
 # ------------------------------
 
 class NORMALTOOLS_PT_MainPanel(bpy.types.Panel):
-    bl_label = "法线工具 v3.0"
+    bl_label = "NormalEdit v2.0"
     bl_idname = "NORMALTOOLS_PT_main"
     bl_space_type = "VIEW_3D"
     bl_region_type = "UI"
-    bl_category = "Normal Tools"
+    bl_category = "NormalEdit"
 
     def draw(self, context):
         layout = self.layout
