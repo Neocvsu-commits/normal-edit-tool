@@ -1,7 +1,7 @@
 bl_info = {
     "name": "NormalEdit",
     "author": "Neo",
-    "version": (2, 0, 0),
+    "version": (3, 0, 0),
     "blender": (4, 2, 0),
     "location": "View3D > Sidebar > NormalEdit",
     "description": "法线工具集：智能压面、手动压面、解锁重置、硬边面选择、锁定法线、SG转法线",
