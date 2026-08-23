@@ -400,7 +400,7 @@ class NORMALTOOLS_OT_SGToNormals(bpy.types.Operator):
 # ------------------------------
 
 class NORMALTOOLS_PT_MainPanel(bpy.types.Panel):
-    bl_label = "NormalEdit v2.0"
+    bl_label = "NormalEdit v3.0"
     bl_idname = "NORMALTOOLS_PT_main"
     bl_space_type = "VIEW_3D"
     bl_region_type = "UI"
