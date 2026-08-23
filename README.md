@@ -18,10 +18,10 @@
 
 ## 安装
 
-1. 从仓库下载 `NormalEdit.py`（单文件插件，直接装）
+1. 前往 [Releases 页面](https://github.com/Neocvsu-commits/Blender-NormalEdit/releases/latest) 下载 `NormalEdit.zip`（不用解压）
 2. Blender 打开 `编辑 > 偏好设置 > 插件`
 3. 点右上角下拉菜单，选 `从磁盘安装...`
-4. 选中 `NormalEdit.py`，勾选启用
+4. 选中 zip，勾选启用
 5. 3D 视图按 `N`，侧栏里找 **NormalEdit**
 
 | 项目 | 内容 |
